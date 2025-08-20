@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ارائه حرفه‌ای خدمات فریلنسری | نمونه کار و تخصص</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+            color: #2c3e50;
+            line-height: 1.6;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            margin: 30px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #4a6580 100%);
+            color: white;
+            padding: 35px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .github-badge {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .github-badge i {
+            margin-right: 8px;
+        }
+        
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .logo i {
+            margin-left: 15px;
+            color: #6e8efb;
+        }
+        
+        header h1 {
+            font-size: 28px;
+            margin: 20px 0;
+            color: white;
+            line-height: 1.4;
+        }
+        
+        .subtitle {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.85);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .message-container {
+            background: #f9f9ff;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-right: 5px solid #6e8efb;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+        }
+        
+        .message {
+            line-height: 1.9;
+            color: #444;
+            font-size: 17px;
+        }
+        
+        .message p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .highlight {
+            background: linear-gradient(135deg, #6e8efb33 0%, #a777e333 100%);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 30px 0;
+            border: 1px solid #6e8efb22;
+        }
+        
+        .highlight h3 {
+            color: #6e8efb;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .highlight h3 i {
+            margin-left: 10px;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        
+        .feature {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: all 0.3s ease;
+            border-top: 4px solid #6e8efb;
+        }
+        
+        .feature:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+        }
+        
+        .feature i {
+            font-size: 36px;
+            color: #6e8efb;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #6e8efb 0%, #a777e3 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .feature h3 {
+            margin-bottom: 15px;
+            color: #2c3e50;
+            font-size: 20px;
+        }
+        
+        .feature p {
+            color: #666;
+            line-height: 1.7;
+        }
+        
+        .cta {
+            text-align: center;
+            margin: 40px 0 30px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #6e8efb 0%, #a777e3 100%);
+            color: white;
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+            box-shadow: 0 8px 25px rgba(110, 142, 251, 0.35);
+            transition: all 0.3s ease;
+            margin: 10px;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 12px 30px rgba(110, 142, 251, 0.5);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #6e8efb;
+            color: #6e8efb;
+            box-shadow: none;
+        }
+        
+        .btn-outline:hover {
+            background: linear-gradient(135deg, #6e8efb 0%, #a777e3 100%);
+            color: white;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #2c3e50;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 15px;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            font-size: 18px;
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background: #6e8efb;
+            transform: translateY(-3px);
+        }
+        
+        .signature {
+            margin-top: 35px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(0, 0, 0, 0.08);
+            text-align: left;
+        }
+        
+        .signature strong {
+            color: #6e8efb;
+            font-size: 18px;
+        }
+        
+        .signature p {
+            margin-bottom: 10px;
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 25px 0;
+            justify-content: center;
+        }
+        
+        .tech-item {
+            background: rgba(110, 142, 251, 0.1);
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 14px;
+            color: #6e8efb;
+            border: 1px solid rgba(110, 142, 251, 0.2);
+        }
+        
+        @media (max-width: 768px) {
+            .features {
+                grid-template-columns: 1fr;
+            }
+            
+            .message-container {
+                padding: 20px;
+            }
+            
+            header h1 {
+                font-size: 22px;
+            }
+            
+            .subtitle {
+                font-size: 16px;
+            }
+            
+            .content {
+                padding: 25px;
+            }
+            
+            .github-badge {
+                position: relative;
+                top: 0;
+                left: 0;
+                margin-bottom: 20px;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="github-badge">
+                <i class="fab fa-github"></i>
+                <span>نمونه کار حرفه‌ای</span>
+            </div>
+            <div class="logo">
+                <i class="fas fa-code-branch"></i>
+                <span>ارائه خدمات توسعه وب و اپلیکیشن</span>
+            </div>
+            <h1>طراحی و توسعه ربات و وب‌اپلیکیشن با فناوری‌های روز دنیا</h1>
+            <p class="subtitle">تخصص در پیاده‌سازی پروژه‌های مبتنی بر هوش مصنوعی، چت‌بات‌ها و پلتفرم‌های تعاملی</p>
+        </header>
+        
+        <div class="content">
+            <div class="message-container">
+                <div class="message">
+                    <p>با درود،</p>
+                    
+                    <p>با بررسی نیازمندی‌های پروژه شما، با اطمینان کامل اعلام آمادگی می‌کنم که این پروژه را با بالاترین استانداردهای فنی و مطابق با انتظارات شما به انجام برسانم. به عنوان یک توسعه‌دهنده با سابقه، پروژه‌های متعددی در حوزه طراحی ربات و وب‌اپلیکیشن را با موفقیت به پایان رسانده‌ام.</p>
+                    
+                    <p>تخصص اصلی من در توسعه Frontend با React/Next.js و Backend با Node.js است و با Bot API و WebApp تجربه کاری عمیقی دارم. همچنین با n8n آشنایی کامل دارم و می‌توانم از آن برای اتوماسیون گردش کار پروژه استفاده کنم.</p>
+                    
+                    <div class="highlight">
+                        <h3><i class="fas fa-lightbulb"></i> پیشنهاد ویژه</h3>
+                        <p>برای این پروژه، یک راه‌حل جامع شامل طراحی UX/UI مدرن، توسعه Frontend و Backend، پیاده‌سازی سیستم چت هوشمند و پنل مدیریت پیشنهاد می‌دهم. زمان پیش‌بینی شده برای تکمیل پروژه ۴ تا ۶ هفته و هزینه بر اساس پیچیدگی نهایی پروژه بین ۱.۲ تا ۱.۸ میلیون تومان خواهد بود.</p>
+                    </div>
+                    
+                    <p>همچنین نمونه کارهای مشابهی دارم که می‌توانم برای بررسی بیشتر ارائه دهم. تضمین می‌دهم که پروژه شما را با کیفیت عالی و در زمان توافق شده تحویل دهم و پشتیبانی کاملی پس از تحویل ارائه خواهم کرد.</p>
+                    
+                    <p>مایل هستم در صورت تمایل، یک جلسه آنلاین برای بحث بیشتر در مورد جزئیات پروژه و ارائه پیشنهاد دقیق‌تر ترتیب دهیم.</p>
+                </div>
+            </div>
+            
+            <h2 style="text-align: center; margin-bottom: 30px; color: #2c3e50;">مزایای همکاری با من</h2>
+            
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-medal"></i>
+                    <h3>کیفیت بالا</h3>
+                    <p>استفاده از بهترین روش‌های کدنویسی و آخرین تکنولوژی‌های روز دنیا برای تضمین کیفیت نهایی</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-bolt"></i>
+                    <h3>تحویل به موقع</h3>
+                    <p>پایبندی دقیق به زمان‌بندی توافق شده و ارائه نسخه‌های منظم برای بررسی پیشرفت</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>پشتیبانی بلندمدت</h3>
+                    <p>پشتیبانی ۶ ماهه رایگان پس از تحویل پروژه و ارائه راه‌حل‌های مقرون به صرفه برای توسعه‌های آینده</p>
+                </div>
+            </div>
+            
+            <h3 style="text-align: center; margin: 40px 0 20px; color: #2c3e50;">تکنولوژی‌های مورد استفاده</h3>
+            <div class="tech-stack">
+                <div class="tech-item">React/Next.js</div>
+                <div class="tech-item">Node.js</div>
+                <div class="tech-item">Python</div>
+                <div class="tech-item">MongoDB</div>
+                <div class="tech-item">PostgreSQL</div>
+                <div class="tech-item">Bot API</div>
+                <div class="tech-item">WebApp</div>
+                <div class="tech-item">n8n</div>
+            </div>
+            
+            <div class="cta">
+                <a href="#contact" class="btn">دریافت پیشنهاد رایگان</a>
+                <a href="#portfolio" class="btn btn-outline">مشاهده نمونه کارها</a>
+            </div>
+            
+            <div class="signature">
+                <p>با احترام،</p>
+                <p><strong>Poorya Fallah</strong></p>
+                <p>توسعه‌دهنده Full Stack و متخصص هوش مصنوعی</p>
+                <p>📧 Email: azadi137474@gmail.com</p>
+                <p>📞 Tel:09184800714</p>
+                <p>🔗 portfolio.example.com</p>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+            </div>
+            <p>© 2025 - کلیه حقوق محفوظ است | طراحی و توسعه با Passion و ❤️</p>
+        </footer>
+    </div>
+</body>
+</html>
